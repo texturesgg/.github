@@ -11,6 +11,7 @@ Reusable, zero-unsafe Rust crates designed to work across ports, emulators, edit
 | [**`gx-texture`**](https://github.com/texturesgg/gx-texture) ([crates.io](https://crates.io/crates/gx-texture)) | Game-agnostic GameCube & Wii GX texture codec (decode, encode, CMPR, palette quantization) | Rust, C99, Python, WASM |
 | [**`tgg-hsd`**](https://github.com/texturesgg/tgg-hsd) ([crates.io](https://crates.io/crates/tgg-hsd)) | HAL HSD (`.dat`) archive parser, mutable block graph, GX mesh/stripifier/animation codecs, and clean-room MEP-1 cosmetic-safety verifier (`.mep1`) | Rust, C99, Python, WASM |
 | [**`melee-pack`**](https://github.com/texturesgg/melee-pack) ([crates.io](https://crates.io/crates/melee-pack)) | Host-agnostic MEP-1 Melee asset pack manifest (`pack.json`), `.zip`/directory I/O, RFC 8878 Zstd raw-prefix patches, and verification | Rust (WASM-ready core) |
+| [**`melee-status`**](https://github.com/texturesgg/melee-status) ([crates.io](https://crates.io/crates/melee-status)) | Clean-room MEP-2 read-only local Melee game status stream (NDJSON, discovery, throttling, OBS SSE bridge) | Rust, C99/C++17, WASM core |
 
 > **Migrating from older crates?** `dat-edit` and `hal-dat-raw` have been superseded by MIT-licensed **`tgg-hsd`**. `dat-parser` remains available as the GPL-3.0 scene and draw-evaluation layer backing `hsd-render` and `tgg-studio`.
 
